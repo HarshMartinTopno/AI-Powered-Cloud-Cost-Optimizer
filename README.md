@@ -141,5 +141,5 @@ On macOS or Linux, use `.venv/bin/python`.
 - Python, [requests](https://pypi.org/project/requests/),
   [python-dotenv](https://pypi.org/project/python-dotenv/),
   [jsonschema](https://pypi.org/project/jsonschema/), [pytest](https://pypi.org/project/pytest/)
-- AI assistance: Claude (Anthropic) wrote the code, tests and this README.
+- AI assistance: Claude (Anthropic) helped with the code, tests and this README.
 - The LLM set in `.env` writes the profile, bill and recommendations at run time.
